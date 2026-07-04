@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Museum Of Waniya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <canvas id="particles-canvas"></canvas>
+
+  <div id="bouquet-container"></div>
+
+  <div class="museum">
+
+    <section class="hero">
+      <div class="glass-card hero-card">
+        <p class="hero-label">✦ THE MUSEUM OF</p>
+        <h1>Waniya</h1>
+        <p class="hero-subtitle">"a gallery of curated moments"</p>
+      </div>
+    </section>
+
+    <section class="bouquet-section">
+      <p class="bouquet-hint">↔ &nbsp;swipe to rotate the bouquet&nbsp; ↔</p>
+    </section>
+
+    <section class="exhibit">
+      <div class="glass-card exhibit-card">
+        <div class="exhibit-number">E X H I B I T &nbsp; I</div>
+        <div class="photo-frame">
+          <img src="assets/images/waniya-1.jpg" alt="Waniya" loading="lazy">
+        </div>
+        <div class="quote">
+          <span class="quote-mark">"</span>
+          Some smiles quietly earn attention. The kind of moment that deserved its own frame.
+          <span class="quote-mark">"</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="exhibit">
+      <div class="glass-card exhibit-card">
+        <div class="exhibit-number">E X H I B I T &nbsp; I I</div>
+        <div class="photo-frame">
+          <img src="assets/images/waniya-2.jpg" alt="Waniya" loading="lazy">
+        </div>
+        <div class="quote">
+          <span class="quote-mark">"</span>
+          Simplicity often becomes the most memorable. Curated from the archives of shared fashion counsel.
+          <span class="quote-mark">"</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="exhibit">
+      <div class="glass-card exhibit-card">
+        <div class="exhibit-number">E X H I B I T &nbsp; I I I</div>
+        <div class="photo-collection">
+          <div class="photo-frame">
+            <img src="assets/images/waniya-3.jpg" alt="Waniya" loading="lazy">
+          </div>
+          <div class="collection-connector">✦</div>
+          <div class="photo-frame">
+            <img src="assets/images/dress.jfif" alt="Collection" loading="lazy">
+          </div>
+        </div>
+        <div class="quote">
+          <span class="quote-mark">"</span>
+          A structured collection of moments. Countless reasons to appreciate having you around.
+          <span class="quote-mark">"</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="preserved-section">
+      <div class="glass-card preserved-card">
+        <div class="preserved-label">✦ P R E S E R V E D ✦</div>
+        <div class="preserved-quote">
+          "AP achy lagte hen mujhy,<br>
+          like Pasand hen mujhy,<br>
+          okay tataa bye bye"
+        </div>
+        <div class="preserved-caption">— archived with care —</div>
+      </div>
+    </section>
+
+    <section class="gift-section">
+      <button id="gift-btn">
+        <span class="gift-icon">🎁</span>
+        <span class="gift-text">Special Gift</span>
+      </button>
+      <div id="gift-reveal" class="glass-card gift-card">
+        <div class="gift-ribbon"></div>
+        <div class="photo-frame">
+          <img src="assets/images/teddy-bear.jpg" alt="Teddy Bear" loading="lazy">
+        </div>
+        <div class="quote">
+          <span class="quote-mark">"</span>
+          You looked at me like I was your teddy bear, so I stayed — because even bears know when they've found someone worth protecting.
+          <span class="quote-mark">"</span>
+        </div>
+        <div class="gift-from">— from the curator —</div>
+      </div>
+    </section>
+
+    <section class="finale">
+      <div class="glass-card finale-card">
+        <div class="finale-quote">
+          "You once said you loved bouquets but never received one.<br>
+          I couldn't hand you one in person,<br>
+          so I made one that never fades."
+        </div>
+        <div class="gold-divider">✦ ✦ ✦</div>
+        <p class="closing-text">
+          Some museums preserve history.<br>
+          This one preserves appreciation.
+        </p>
+        <p class="closing-text">
+          Thank you for every laugh, conversation,<br>
+          and memory worth keeping.
+        </p>
+        <div class="signature">Uzair</div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-candle">🕯️</div>
+      <p>Happy Birthday, Waniya</p>
+      <p class="footer-date">5th August 2026</p>
+    </footer>
+
+  </div>
+
+  <button id="music-toggle" class="music-btn" aria-label="Toggle music">
+    <span class="music-icon">♪</span>
+  </button>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="assets/music/bgm.mp3" type="audio/mpeg">
+  </audio>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+  <script type="module" src="js/bouquet.js"></script>
+
+</body>
+</html>
